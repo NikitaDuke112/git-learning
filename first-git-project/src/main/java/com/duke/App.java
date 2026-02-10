@@ -10,7 +10,7 @@ public class App
     {
         System.out.println( "GIT DEVELOP" );
         System.out.println("Git learning!!!");
-        System.out.println("It's terribly difficult");
+        System.out.println("It's terribly difficult adawdw");
         System.out.println("I'm happy");
         System.out.println("!!!!");
     }
